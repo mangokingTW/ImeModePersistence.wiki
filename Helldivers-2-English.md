@@ -23,13 +23,11 @@ Install with `...-setup-admin.exe` (the administrator one) and tick **Start auto
 ## Steps
 
 1. Install `...-setup-admin.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon**.
-2. Start Helldivers 2, then press **Win + D** to reach the desktop.
-
-   Do not Alt-Tab to another program. The utility remembers the last *foreground* program; the desktop and taskbar are excluded, but **other programs are not** — Alt-Tab into a browser and step 5 captures the browser's class.
+2. Start Helldivers 2, then press the **Windows key** to bring up the taskbar.
 3. Find the tray icon at the bottom right — Windows 11 hides new icons behind the **⌃** chevron next to the clock.
 4. Right-click it → **App language bindings...**
-5. **Check what was captured before capturing it**: hover the tray icon, and the app line should read `class:stingray_window`. If it names something else, that is what will be captured — return to the game and press Win + D again.
-6. Press **Use window class**. The field fills with `class:stingray_window`, the same value the app line showed.
+5. **Check first**: hover the tray icon; the app line should read `class:stingray_window`. Anything else means it would capture the wrong program — return to the game and try again.
+6. Press **Use window class**. The field fills with `class:stingray_window`.
 7. Choose `English (United States)` under **Language**.
 8. Press **Add / update**.
 9. Return to the game.
@@ -52,7 +50,7 @@ Untick **Keep mode across windows** in the tray menu. Bindings keep working.
 |---|---|
 | App shows `(unknown)` | Not running as administrator. Tray menu → **Restart as administrator** |
 | Bound language shows `(no rule)` | The rule does not match. Check it is exactly the `class:` string the tooltip shows |
-| The list shows a different program | That was the foreground program when you pressed Use window class. Select it, press **Remove selected**, return to the game and press Win + D again |
+| The list shows a different program | It captured the wrong one. Select it, press **Remove selected**, return to the game and try again |
 | Last attempt says it did not take effect | Please [report it](https://github.com/mangokingTW/ImeModePersistence/issues), but see below |
 | Updating asks you to close the program | You used the no-administrator installer and elevated by hand. Reinstall with `...-setup-admin.exe` |
 | Setup ends with `CreateProcess failed; code 740` | A bug in v0.7.1, fixed in v0.7.2. The install itself completed — start it by hand, or install v0.7.2 |
