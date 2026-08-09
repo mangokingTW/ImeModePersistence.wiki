@@ -65,7 +65,7 @@ A fifth line, *Normal privileges - elevated programs are invisible*, means the u
 
 **A binding pins a language, not one specific IME** — Chinese, English and Japanese can each be bound, but if one language has several IMEs installed the first one is used.
 
-**Some programs change it straight back** — the utility retries a few times, then backs off for a few seconds before trying again rather than fighting the program. Switching to another window and back retries immediately.
+**Some programs change it straight back** — the utility retries a few times, then backs off before trying again rather than fighting the program: a few seconds at first, longer the more the program insists, up to half a minute. Switching to another window and back retries immediately.
 
 **Could anti-cheat flag it?** It does not modify the game, read its memory, inject anything, or synthesise keystrokes. Switching works by posting the window Windows' **standard input-language-change notification** — the same one the system delivers when you press Win+Space, which the window is free to ignore — and falling back to Windows' own input settings when that does not take. The full list is on the [Helldivers 2](Helldivers-2-English) page.
 
