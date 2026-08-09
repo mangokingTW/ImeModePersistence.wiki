@@ -13,6 +13,8 @@ Windows utility that controls how input methods behave across programs: it carri
 > The source, build workflow and release artifacts are all public and built by GitHub Actions from the tagged commit, so you can inspect or reproduce them. On that basis, **whether to keep using it is your decision.**
 >
 > If it gets deleted: use the portable `zip`, or leave *Start automatically at logon* unticked.
+>
+> **Code signing:** this project uses [SignPath Foundation](https://signpath.org) for free code signing (application pending). Until it is active, releases are unsigned — see the [code signing policy](https://github.com/mangokingTW/ImeModePersistence/blob/main/docs/code-signing-policy.md).
 
 ## Install
 
