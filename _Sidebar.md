@@ -1,13 +1,16 @@
 ### ImeModePersistence
 
-- **[首頁 / Home](Home)**
+**繁體中文**
 
-**逐步教學**
+- [首頁](Home)
+- [Helldivers 2 教學](Helldivers-2)
 
-- [Helldivers 2](Helldivers-2)
+**English**
 
-**專案**
+- [Home](Home-English)
+- [Helldivers 2 guide](Helldivers-2-English)
 
-- [README](https://github.com/mangokingTW/ImeModePersistence#readme)
-- [設計筆記 / Design notes](https://github.com/mangokingTW/ImeModePersistence/blob/main/docs/design.md)
+---
+
 - [Releases](https://github.com/mangokingTW/ImeModePersistence/releases)
+- [README](https://github.com/mangokingTW/ImeModePersistence#readme)

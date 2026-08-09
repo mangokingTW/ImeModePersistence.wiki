@@ -1,0 +1,60 @@
+# Controlling the Chinese IME in Helldivers 2
+
+[繁體中文](Helldivers-2) · **English**
+
+Helldivers 2 does not reliably handle IME state. If the system is in Chinese mode when you enter the game, keystrokes are intercepted by the IME and there is no dependable in-game way back to alphanumeric.
+
+This page pins the game to English. Requires **v0.7.0 or newer**.
+
+## Why ordinary IME tools fail here
+
+The game reads the keyboard directly and does not accept the kind of instruction other programs use to switch input languages. Its anti-cheat also stops other programs from seeing which program it is — so a rule that names an executable never applies to it.
+
+This utility works around both: it identifies the window by its **class** (a name every window has) and switches through Windows' own input settings rather than instructing the game.
+
+## One requirement
+
+**The utility must run as administrator or it cannot see this game at all.** The game itself runs as administrator, and Windows does not let a lower-privileged program read a higher-privileged one's windows — not even the window class. Without it, the app line reads `(unknown)` and there is nothing to enter.
+
+Choose **Install for all users** during setup, or use **Restart as administrator** in the tray menu.
+
+## Steps
+
+1. Install v0.7.0 or newer from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), choosing **Install for all users** and ticking **Start automatically at logon**.
+2. Start Helldivers 2, then Alt-Tab back to the desktop.
+3. Find the tray icon at the bottom right — Windows 11 hides new icons behind the **⌃** chevron next to the clock.
+4. Right-click it → **App language bindings...**
+5. Press **Use window class**. The field fills with `class:stingray_window`.
+6. Choose `English (United States)` under **Language**.
+7. Press **Add / update**.
+8. Return to the game.
+
+You do not need to look that class up — the button fills it in from the program you were last in.
+
+## Checking it worked
+
+**Hover** the tray icon; do not click it. Clicking makes the game lose focus, so you see the wrong thing. On success the app line reads `class:stingray_window`, the bound and actual languages match, and the last attempt says it took effect.
+
+`class:` rather than a file path is expected, not a fault: anti-cheat blocks reading the game's location, so the utility uses the only identity it can see.
+
+## Only want the game rule
+
+Untick **Keep mode across windows** in the tray menu. Bindings keep working.
+
+## Troubleshooting
+
+| Symptom | What to do |
+|---|---|
+| App shows `(unknown)` | Not running as administrator. Tray menu → **Restart as administrator** |
+| Bound language shows `(no rule)` | The rule does not match. Check it is exactly the `class:` string the tooltip shows |
+| Last attempt says it did not take effect | Please [report it](https://github.com/mangokingTW/ImeModePersistence/issues), but see below |
+| Updating asks you to close the program | You installed *for me only* and elevated by hand. Reinstall *for all users* |
+| It does not start at logon | Tick **Start automatically at logon** during setup. Elevated autostart is set up by the installer; the tray's normal-privileges option cannot start an elevated program |
+
+## What this does not do
+
+It does not modify the game, read its memory, or interfere with it. Switching goes through Windows' own input settings, and where that does not work it gives up quietly rather than forcing anything — those techniques are what anti-cheat exists to catch, and a false positive costs you the account.
+
+## Other games
+
+The same approach works for any program whose executable cannot be seen: **Use window class** fills in its class for you. Games built on the same engine may share a class name.
