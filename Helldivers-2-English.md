@@ -21,6 +21,8 @@ This utility works around both: it identifies the window by its **class** (a nam
 ## Steps
 
 1. Install `...-setup-admin.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon** — it then starts elevated at every logon with no UAC prompt.
+
+   Setup also offers **Bind Helldivers 2 to English input**. Tick it and steps 5–8 below happen for you on first run — skip to "Checking it worked". Leave it unticked to set the rule by hand, or to bind a different language.
 2. Start Helldivers 2, then press the **Windows key** to bring up the taskbar.
 3. Find the tray icon at the bottom right — Windows 11 hides new icons behind the **⌃** chevron next to the clock.
 4. **Check first**: **hover** the icon; the app line should read `class:stingray_window`. Anything else means it would capture the wrong program — return to the game and try again.
