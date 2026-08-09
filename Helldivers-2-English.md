@@ -49,6 +49,7 @@ Untick **Keep mode across windows** in the tray menu. Bindings keep working.
 | Bound language shows `(no rule)` | The rule does not match. Check it is exactly the `class:` string the tooltip shows |
 | Last attempt says it did not take effect | Please [report it](https://github.com/mangokingTW/ImeModePersistence/issues), but see below |
 | Updating asks you to close the program | You installed *for me only* and elevated by hand. Reinstall *for all users* |
+| Setup ends with `CreateProcess failed; code 740` | A bug in v0.7.1, fixed in v0.7.2. The install itself completed — start it by hand, or install v0.7.2 |
 | It does not start at logon | Tick **Start automatically at logon** during setup. Elevated autostart is set up by the installer; the tray's normal-privileges option cannot start an elevated program |
 
 ## What this does not do
