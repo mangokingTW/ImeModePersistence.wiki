@@ -37,9 +37,9 @@ Windows keeps IME state **per thread**. Move to another window and the conversio
 
 **Settings → Time & language → Typing → Advanced keyboard settings → _Let me use a different input method for each app window_ does not fix this.** That setting governs *which* input method is active, not whether that method is in native or alphanumeric mode — turn it off and switching windows still reverts to Chinese.
 
-**No Windows setting covers the conversion mode**, which is why this utility exists.
+**No Windows setting covers the conversion mode.** That is this utility's **first** purpose: carrying the native/alphanumeric mode you chose to the next window.
 
-One case is further out of reach still — a **fullscreen game reading raw input** takes the keyboard directly and does not participate in IME state management at all. [Helldivers 2](Helldivers-2-English) is one, and it is why this utility was written.
+Its **second** purpose is pinning a specific program to an input language, including the kind no setting can reach — a **fullscreen game reading raw input** takes the keyboard directly and does not participate in IME state management at all, so it can only be handled from outside. [Helldivers 2](Helldivers-2-English) is one.
 
 ## What it does
 
