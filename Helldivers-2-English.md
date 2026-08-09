@@ -12,17 +12,15 @@ This page pins the game to English.
 
 The game reads the keyboard directly and does not accept the kind of instruction other programs use to switch input languages. Its anti-cheat also stops other programs from seeing which program it is — so a rule that names an executable never applies to it.
 
-This utility works around both: it identifies the window by its **class** (a name every window has) and switches through Windows' own input settings rather than instructing the game.
+This utility works around both: it identifies the window by its **class** (a name every window has) and asks it to switch with Windows' standard input-language-change notification — the same one the system sends when you press Win+Space.
 
 ## One requirement
 
-**The utility must run as administrator or it cannot see this game at all.** The game itself runs as administrator, and Windows does not let a lower-privileged program read a higher-privileged one's windows — not even the window class. Without it, the app line reads `(unknown)` and there is nothing to enter.
-
-Install with `...-setup-admin.exe` (the administrator one) and tick **Start automatically at logon** — it then starts elevated at logon with no UAC prompt. **Restart as administrator** in the tray menu elevates on demand.
+**The utility must run as administrator or it cannot see this game at all.** The game itself runs as administrator, and Windows does not let a lower-privileged program read a higher-privileged one's windows — not even the window class. Without it, the app line reads `(unknown)` and there is nothing to enter; **Restart as administrator** in the tray menu fixes that on the spot.
 
 ## Steps
 
-1. Install `...-setup-admin.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon**.
+1. Install `...-setup-admin.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon** — it then starts elevated at every logon with no UAC prompt.
 2. Start Helldivers 2, then press the **Windows key** to bring up the taskbar.
 3. Find the tray icon at the bottom right — Windows 11 hides new icons behind the **⌃** chevron next to the clock.
 4. **Check first**: **hover** the icon; the app line should read `class:stingray_window`. Anything else means it would capture the wrong program — return to the game and try again.
@@ -53,7 +51,6 @@ Untick **Keep mode across windows** in the tray menu. Bindings keep working.
 | The list shows a different program | It captured the wrong one. Select it, press **Remove selected**, return to the game and try again |
 | Last attempt says it did not take effect | Please [report it](https://github.com/mangokingTW/ImeModePersistence/issues), but see below |
 | Updating asks you to close the program | You used the no-administrator installer and elevated by hand. Reinstall with `...-setup-admin.exe` |
-| Setup ends with `CreateProcess failed; code 740` | A bug in v0.7.1, fixed in v0.7.2. The install itself completed — start it by hand, or install v0.7.2 |
 | It does not start at logon | Tick **Start automatically at logon** during setup, or from the tray menu — while elevated it registers an elevated scheduled task |
 
 ## What this does not do
