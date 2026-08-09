@@ -10,7 +10,3 @@
 - [Home](Home-English)
 - [Helldivers 2 guide](Helldivers-2-English)
 
----
-
-- [Releases](https://github.com/mangokingTW/ImeModePersistence/releases)
-- [README](https://github.com/mangokingTW/ImeModePersistence#readme)
