@@ -31,6 +31,16 @@ Two things commonly get in the way:
 - The blue **Windows protected your PC** screen → *More info → Run anyway*. The files are unsigned, so this is a reputation warning rather than a virus detection.
 - **Antivirus deleting the installer** → unsigned installers are frequently caught by heuristics. Use the portable `zip`, which is functionally identical.
 
+## Why you would want it
+
+Windows keeps IME state **per thread**, not globally. That is by design rather than a defect, but the result is that you press Shift to get alphanumeric, switch window, and you are back in Chinese.
+
+**Try the built-in setting first** — Settings → Time & language → Typing → Advanced keyboard settings → *Let me use a different input method for each app window*. Turning it off makes the **input method** global. If that solves your problem, you do not need this utility.
+
+What it does not cover is the **conversion mode**, native versus alphanumeric within an IME: in practice that stays per-window. This utility fills that gap.
+
+And one case no setting can reach — a **fullscreen game reading raw input** takes the keyboard directly and does not participate in IME state management, so no Windows setting affects it. [Helldivers 2](Helldivers-2-English) is one, and it is why this utility exists.
+
 ## What it does
 
 **Keep mode across windows** (on by default) — type Chinese in one window, switch to another, and Chinese comes back. Press Shift to go alphanumeric and that is what the next window gets. It follows your most recent deliberate change. Untick it in the tray menu if you do not want it.
