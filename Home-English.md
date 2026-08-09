@@ -33,13 +33,13 @@ Two things commonly get in the way:
 
 ## Why you would want it
 
-Windows keeps IME state **per thread**, not globally. That is by design rather than a defect, but the result is that you press Shift to get alphanumeric, switch window, and you are back in Chinese.
+Windows keeps IME state **per thread**. Move to another window and the conversion mode reverts to the IME's default — for a Chinese keyboard, that means **Chinese**. So you press Shift for alphanumeric, switch window, and you are typing Chinese again.
 
-**Try the built-in setting first** — Settings → Time & language → Typing → Advanced keyboard settings → *Let me use a different input method for each app window*. Turning it off makes the **input method** global. If that solves your problem, you do not need this utility.
+**Settings → Time & language → Typing → Advanced keyboard settings → _Let me use a different input method for each app window_ does not fix this.** That setting governs *which* input method is active, not whether that method is in native or alphanumeric mode — turn it off and switching windows still reverts to Chinese.
 
-What it does not cover is the **conversion mode**, native versus alphanumeric within an IME: in practice that stays per-window. This utility fills that gap.
+**No Windows setting covers the conversion mode**, which is why this utility exists.
 
-And one case no setting can reach — a **fullscreen game reading raw input** takes the keyboard directly and does not participate in IME state management, so no Windows setting affects it. [Helldivers 2](Helldivers-2-English) is one, and it is why this utility exists.
+One case is further out of reach still — a **fullscreen game reading raw input** takes the keyboard directly and does not participate in IME state management at all. [Helldivers 2](Helldivers-2-English) is one, and it is why this utility was written.
 
 ## What it does
 
