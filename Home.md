@@ -32,7 +32,7 @@ Windows 小工具，切換視窗時保留你**最後一次選擇的輸入模式*
 
 ## 三件常被誤解的事
 
-**不要以管理員身分執行。** 提權不會讓受保護的 process 變得可讀，卻會讓 `HKCU\Run` 的開機自動啟動失效、每次登入彈 UAC，而且非提權的安裝檔無法自動關閉提權的程式（安裝時就會要求你手動關閉）。
+**一般情況不要以管理員身分執行 —— 但有反作弊的遊戲需要。** 提權不會讓受保護的 process 路徑變得可讀，卻會讓 `HKCU\Run` 的開機自動啟動失效、每次登入彈 UAC，而且非提權的安裝檔無法自動關閉提權的程式。唯一的例外是**本身以提權執行的程式**（多數有反作弊的遊戲）：UIPI 不讓較低等級的程式讀取它們的視窗資訊，連視窗類別都讀不到，那時就必須提權 —— 詳見 [Helldivers 2](Helldivers-2)。
 
 **「當前程式」顯示 `class:...` 不是故障。** 有反作弊的程式不讓任何人讀它的執行檔路徑，工具會改為顯示它唯一能確定的身分 —— 視窗類別，而那正是規則要填的東西。
 
@@ -60,4 +60,4 @@ This wiki is task-oriented. For what the program is, see the [README](https://gi
 
 **Reading the status** — hover the tray icon rather than clicking it: hovering does not change the foreground window, clicking hands it to the taskbar and you lose the reading you wanted.
 
-**Three things that are commonly misread** — do not run it as administrator; `class:...` on the app line is expected for anti-cheat protected programs, not a fault; and a binding pins a *language*, not one IME among several for that language.
+**Three things that are commonly misread** — do not run it as administrator *unless* the target is itself elevated, as most anti-cheat games are, in which case UIPI blocks reading even their window class; `class:...` on the app line is expected for anti-cheat protected programs, not a fault; and a binding pins a *language*, not one IME among several for that language.
