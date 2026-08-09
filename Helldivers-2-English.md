@@ -25,8 +25,8 @@ Install with `...-setup-admin.exe` (the administrator one) and tick **Start auto
 1. Install `...-setup-admin.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon**.
 2. Start Helldivers 2, then press the **Windows key** to bring up the taskbar.
 3. Find the tray icon at the bottom right — Windows 11 hides new icons behind the **⌃** chevron next to the clock.
-4. Right-click it → **App language bindings...**
-5. **Check first**: hover the tray icon; the app line should read `class:stingray_window`. Anything else means it would capture the wrong program — return to the game and try again.
+4. **Check first**: **hover** the icon; the app line should read `class:stingray_window`. Anything else means it would capture the wrong program — return to the game and try again.
+5. Right-click it → **App language bindings...**
 6. Press **Use window class**. The field fills with `class:stingray_window`.
 7. Choose `English (United States)` under **Language**.
 8. Press **Add / update**.
