@@ -16,11 +16,11 @@ This utility works around both: it identifies the window by its **class** (a nam
 
 **The utility must run as administrator or it cannot see this game at all.** The game itself runs as administrator, and Windows does not let a lower-privileged program read a higher-privileged one's windows — not even the window class. Without it, the app line reads `(unknown)` and there is nothing to enter.
 
-Install with `...-setup.exe` (the administrator one) and tick **Start automatically at logon** — it then starts elevated at logon with no UAC prompt. **Restart as administrator** in the tray menu elevates on demand.
+Install with `...-setup-admin.exe` (the administrator one) and tick **Start automatically at logon** — it then starts elevated at logon with no UAC prompt. **Restart as administrator** in the tray menu elevates on demand.
 
 ## Steps
 
-1. Install `...-setup.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon**.
+1. Install `...-setup-admin.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon**.
 2. Start Helldivers 2, then Alt-Tab back to the desktop.
 3. Find the tray icon at the bottom right — Windows 11 hides new icons behind the **⌃** chevron next to the clock.
 4. Right-click it → **App language bindings...**
@@ -48,7 +48,7 @@ Untick **Keep mode across windows** in the tray menu. Bindings keep working.
 | App shows `(unknown)` | Not running as administrator. Tray menu → **Restart as administrator** |
 | Bound language shows `(no rule)` | The rule does not match. Check it is exactly the `class:` string the tooltip shows |
 | Last attempt says it did not take effect | Please [report it](https://github.com/mangokingTW/ImeModePersistence/issues), but see below |
-| Updating asks you to close the program | You used the no-administrator installer and elevated by hand. Reinstall with `...-setup.exe` |
+| Updating asks you to close the program | You used the no-administrator installer and elevated by hand. Reinstall with `...-setup-admin.exe` |
 | Setup ends with `CreateProcess failed; code 740` | A bug in v0.7.1, fixed in v0.7.2. The install itself completed — start it by hand, or install v0.7.2 |
 | It does not start at logon | Tick **Start automatically at logon** during setup, or from the tray menu — while elevated it registers an elevated scheduled task |
 

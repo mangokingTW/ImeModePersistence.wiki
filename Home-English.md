@@ -10,7 +10,7 @@ From [Releases](https://github.com/mangokingTW/ImeModePersistence/releases):
 
 | File | What it is |
 |---|---|
-| `...-setup.exe` | Needs administrator rights. **Required for anti-cheat protected games** |
+| `...-setup-admin.exe` | Needs administrator rights. **Required for anti-cheat protected games** |
 | `...-setup-user.exe` | No administrator rights, but cannot control elevated programs |
 | `...-x64.zip` | Portable; unzip and run |
 
@@ -41,7 +41,7 @@ A fifth line, *Normal privileges - elevated programs are invisible*, means the u
 
 **The current program shows something starting with `class:`** — normal, not a fault. Some programs, mostly anti-cheat games, do not let others read their file location, so the utility identifies them by window class instead. That `class:...` string is what a binding rule needs.
 
-**Should I run it as administrator?** Only to control programs that themselves run as administrator, as most anti-cheat games do — Windows does not let a lower-privileged program read a higher-privileged one's windows, not even the window class. Install `...-setup.exe` with autostart ticked and it starts elevated at logon with no UAC prompt; **Restart as administrator** in the tray menu elevates on demand. For ordinary programs only, `...-setup-user.exe` is enough.
+**Should I run it as administrator?** Only to control programs that themselves run as administrator, as most anti-cheat games do — Windows does not let a lower-privileged program read a higher-privileged one's windows, not even the window class. Install `...-setup-admin.exe` with autostart ticked and it starts elevated at logon with no UAC prompt; **Restart as administrator** in the tray menu elevates on demand. For ordinary programs only, `...-setup-user.exe` is enough.
 
 **A binding pins a language, not one specific IME** — Chinese, English and Japanese can each be bound, but if one language has several IMEs installed the first one is used.
 
