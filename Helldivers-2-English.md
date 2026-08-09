@@ -58,7 +58,9 @@ Untick **Keep mode across windows** in the tray menu. Bindings keep working.
 
 ## What this does not do
 
-It does not modify the game, read its memory, or interfere with it. Switching goes through Windows' own input settings, and where that does not work it gives up quietly rather than forcing anything — those techniques are what anti-cheat exists to catch, and a false positive costs you the account.
+It does not modify the game, read its memory, or interfere with it. Switching works by asking the game's window to switch — posting Windows' standard input-language-change notification, the same one the system delivers on Win+Space, which the window is free to ignore — then falling back to Windows' own input settings. Where neither takes, it gives up quietly rather than forcing anything — those techniques are what anti-cheat exists to catch, and a false positive costs you the account.
+
+(Between v0.7.1 and v0.9.1 this utility sent no message at all to such programs and used only the Windows-side route. That turned out unable to switch the language, and v0.9.2 restored the notification. Where an older page said "no message is sent", this description supersedes it.)
 
 ## Other games
 
