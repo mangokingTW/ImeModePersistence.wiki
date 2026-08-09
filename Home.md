@@ -1,12 +1,13 @@
 # ImeModePersistence
 
-Windows 小工具。切換視窗時保留你**最後一次選擇的輸入模式**，也可以把特定程式固定在某個輸入語言。
+Windows 小工具，控制輸入法在程式之間的行為：切換視窗時延續你最後選擇的**輸入模式**（中文／英數），並可把指定程式**固定在某個輸入語言**（中文／英文／日文…）—— 連讀不到執行檔的程式也能綁定，例如有防作弊的全螢幕遊戲。
 
 ## 安裝
 
-1. 到 [Releases](https://github.com/mangokingTW/ImeModePersistence/releases) 下載 **`...-setup.exe`** 安裝，或下載 **`...-x64.zip`** 解壓即用。
-2. 執行後會常駐在**通知區域** —— 螢幕右下角、時鐘左邊。Windows 11 預設把新圖示收起來，要先點時鐘旁的 **⌃** 才看得到。圖示是藍色圓角方塊裡一個白色的「中」。
-3. 在圖示上按右鍵，勾選 **開機時自動啟動**。
+1. 到 [Releases](https://github.com/mangokingTW/ImeModePersistence/releases) 下載 **`...-setup.exe`**（或 **`...-x64.zip`** 解壓即用）。
+2. 安裝時會問要**為所有使用者安裝**還是**只為我安裝**。建議選前者 —— 理由見下方常見問題。
+3. 勾選 **開機時自動啟動**。
+4. 裝好後會常駐在**通知區域** —— 螢幕右下角、時鐘左邊。Windows 11 預設把新圖示收起來，要先點時鐘旁的 **⌃** 才看得到。圖示是藍色圓角方塊裡一個白色的「中」。
 
 裝好就會開始運作，不需要任何設定。
 
@@ -56,10 +57,12 @@ Windows 小工具。切換視窗時保留你**最後一次選擇的輸入模式*
 **「當前程式」顯示 `class:` 開頭的東西，不是程式路徑**
 這是正常的，不是故障。有些程式（多半是有反作弊的遊戲）不允許其他程式讀取它的檔案位置，這時本工具會改用**視窗類別**來辨識它。那串 `class:...` 就是綁定規則要填的內容。
 
-**要不要以管理員身分執行？**
-一般情況**不要**。提權之後開機自動啟動會失效、每次啟動要按一次 UAC，更新時還得手動關掉它。
+**安裝時要選「為所有使用者」還是「只為我」？**
+建議 **為所有使用者**（會提權）。Windows 不讓權限較低的程式讀取權限較高的程式的視窗，而**多數有防作弊的遊戲都是以管理員身分執行** —— 不提權就完全看不到它們，連要綁定什麼都顯示不出來。
 
-唯一的例外是**本身以管理員身分執行的程式**，多數有反作弊的遊戲都是。Windows 不讓權限較低的程式讀取權限較高的程式的視窗，所以那種情況必須提權 —— 詳見 [Helldivers 2](Helldivers-2) 那頁。
+提權安裝的開機自動啟動是一個**排程工作**，不會每次登入彈 UAC。
+
+如果你只在意一般程式、不想要任何提權，選 **只為我安裝** 也完全可用，之後想改主意可以從托盤選單點 **以管理員身分重新啟動**。
 
 **綁定的是語言，不是特定的輸入法**
 中文、英文、日文可以分別綁定。但如果你同一個語言裝了多個輸入法（注音和倉頡都算中文），本工具無法指定其中某一個，會用第一個已安裝的。
@@ -68,7 +71,7 @@ Windows 小工具。切換視窗時保留你**最後一次選擇的輸入模式*
 本工具會重試幾次，若該程式堅持要用自己的設定就不再勉強 —— 這是刻意的，避免和程式互相搶。
 
 **改不了以管理員身分開啟的程式（例如系統管理員終端機）**
-Windows 的權限保護，除非本工具也以管理員身分執行。
+Windows 的權限保護。用「為所有使用者安裝」，或從托盤點 **以管理員身分重新啟動**。左鍵雙擊圖示可以看到目前是否以管理員身分執行。
 
 **會不會被反作弊誤判？**
 本工具不修改遊戲、不讀寫它的記憶體、不注入任何東西、不模擬按鍵。切換是交給 Windows 自己的輸入法設定去做的，對有防作弊的程式更是完全不發送任何訊息。完整清單與判斷依據在 [Helldivers 2](Helldivers-2) 那頁 —— 但沒有人能保證防作弊系統的判斷，所以那頁也寫了不願承擔殘餘風險時該怎麼做。
@@ -81,11 +84,11 @@ Windows 的權限保護，除非本工具也以管理員身分執行。
 
 # English
 
-Windows utility that keeps the **last input mode you chose** when you switch windows, and can pin specific applications to an input language.
+Windows utility for controlling how input methods behave across programs: it carries the **input mode you last chose** (native or alphanumeric) to the next window, and can pin a program to a fixed **input language** — including programs whose executable cannot be read, such as anti-cheat protected fullscreen games.
 
 ## Install
 
-Download **`...-setup.exe`** from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), or the **`...-x64.zip`** portable build. It runs in the notification area at the bottom right — Windows 11 hides new icons behind the **⌃** chevron next to the clock. Right-click the icon and tick **Start with Windows**.
+Download **`...-setup.exe`** from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), or the **`...-x64.zip`** portable build. Setup asks whether to install **for all users** (elevated — recommended, see below) or **for me only**, and offers **Start automatically at logon**. It then runs in the notification area at the bottom right; Windows 11 hides new icons behind the **⌃** chevron next to the clock.
 
 It works as soon as it is installed; no configuration needed. The files are unsigned, so Windows warns on first run — choose *More info → Run anyway*.
 
@@ -107,7 +110,7 @@ It works as soon as it is installed; no configuration needed. The files are unsi
 
 **The current program shows something starting with `class:`** — normal, not a fault. Some programs, mostly anti-cheat games, do not let others read their file location, so the utility identifies them by window class instead. That `class:...` string is what a binding rule needs.
 
-**Should I run it as administrator?** Normally **no** — autostart stops working, you get a UAC prompt every time, and updating means closing it by hand. The exception is a program that itself runs as administrator, as most anti-cheat games do: Windows does not let a lower-privileged program read a higher-privileged one's windows. See the [Helldivers 2](Helldivers-2) page.
+**Install for all users or for me only?** **For all users**, which elevates. Windows does not let a lower-privileged program read a higher-privileged one's windows, and most anti-cheat games run as administrator — without elevation they cannot be seen at all. Elevated autostart is a scheduled task, so there is no UAC prompt at each logon. *For me only* works fine if you only care about ordinary programs; **Restart as administrator** in the tray menu changes your mind later.
 
 **A binding pins a language, not one specific IME** — Chinese, English and Japanese can each be bound, but if one language has several IMEs installed the first one is used.
 
