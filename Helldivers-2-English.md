@@ -14,13 +14,15 @@ The game reads the keyboard directly and does not accept the kind of instruction
 
 This utility works around both: it identifies the window by its **class** (a name every window has) and asks it to switch with Windows' standard input-language-change notification — the same one the system sends when you press Win+Space.
 
-## One requirement
+## One requirement: elevate before each session
 
-**The utility must run as administrator or it cannot see this game at all.** The game itself runs as administrator, and Windows does not let a lower-privileged program read a higher-privileged one's windows — not even the window class. Without it, the app line reads `(unknown)` and there is nothing to enter; **Restart as administrator** in the tray menu fixes that on the spot.
+**The utility must run as administrator or it cannot see this game at all.** The game itself runs as administrator, and Windows does not let a lower-privileged program read a higher-privileged one's windows — not even the window class.
+
+**Autostart runs unelevated** (by design: a program that silently starts elevated at every logon is the persistence pattern antivirus flags). So **after each boot, before you play**, right-click the tray icon → **Restart as administrator** and accept the UAC prompt — only then can it see the game. Without it the app line reads `(unknown)` and there is nothing to enter.
 
 ## Steps
 
-1. Install `...-setup-admin.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon** — it then starts elevated at every logon with no UAC prompt.
+1. Install `...-setup-admin.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon** (it starts unelevated at logon). **Before controlling the game, remember the requirement above: right-click → Restart as administrator.**
 
    Setup also offers **Bind Helldivers 2 to English input**. Tick it and steps 5–8 below happen for you on first run — skip to "Checking it worked". Leave it unticked to set the rule by hand, or to bind a different language.
 2. Start Helldivers 2, then press the **Windows key** to bring up the taskbar.

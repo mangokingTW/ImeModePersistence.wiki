@@ -63,7 +63,7 @@ A fifth line, *Normal privileges - elevated programs are invisible*, means the u
 
 **The current program shows something starting with `class:`** — normal, not a fault. Some programs, mostly anti-cheat games, do not let others read their file location, so the utility identifies them by window class instead. That `class:...` string is what a binding rule needs.
 
-**Should I run it as administrator?** Only to control programs that themselves run as administrator, as most anti-cheat games do — Windows does not let a lower-privileged program read a higher-privileged one's windows, not even the window class. Install `...-setup-admin.exe` with autostart ticked and it starts elevated at logon with no UAC prompt; **Restart as administrator** in the tray menu elevates on demand. For ordinary programs only, `...-setup-user.exe` is enough.
+**Should I run it as administrator?** Only to control programs that themselves run as administrator, as most anti-cheat games do — Windows does not let a lower-privileged program read a higher-privileged one's windows, not even the window class. **Autostart always runs unelevated** (both installers): a program that silently starts elevated at every logon is the persistence pattern antivirus flags, so the utility deliberately does not. To control an elevated program, use **Restart as administrator** in the tray menu to elevate on the spot — once per session, before you need it, accepting one UAC prompt. For ordinary use (mode persistence, binding non-elevated programs) no elevation is needed and `...-setup-user.exe` is enough.
 
 **A binding pins a language, not one specific IME** — Chinese, English and Japanese can each be bound, but if one language has several IMEs installed the first one is used.
 
