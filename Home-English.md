@@ -49,6 +49,8 @@ Its **second** purpose is pinning a specific program to an input language, inclu
 
 **App language bindings** — pin a program to a language: a terminal always English, Word always Chinese. Right-click → **App language bindings...**, then **Browse** for the program, type just its file name to match it wherever it is installed, press **Use last app**, or **Use window class** for a program whose file cannot be read.
 
+For a program whose path carries a version or whose window class has a generated suffix, type a wildcard instead: `glob:*\game.exe` matches the full path and `class-glob:name_*` the window class, using `*` (any run, path separators included) and `?` (one character). Exact rules always win over wildcards.
+
 ## Walkthrough
 
 - **[Controlling the Chinese IME in Helldivers 2](Helldivers-2-English)** — anti-cheat games cannot be identified by their program file and need binding by window class instead.
