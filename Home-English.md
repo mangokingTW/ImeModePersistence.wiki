@@ -51,6 +51,8 @@ Its **second** purpose is pinning a specific program to an input language, inclu
 
 For a program whose path carries a version or whose window class has a generated suffix, type a wildcard instead: `glob:*\game.exe` matches the full path and `class-glob:name_*` the window class, using `*` (any run, path separators included) and `?` (one character). Exact rules always win over wildcards.
 
+**Caret input indicator** (off by default) — **Show input indicator at the cursor** in the tray menu puts a small badge next to the text caret showing what you will actually type: `中` / `あ` / `한` for a language's native mode, `Ａ` when the IME is in alphanumeric mode, or a language code such as `EN`. The choice is remembered. The badge follows the caret and stays out of its own windows; in a field whose reported caret position is unreliable — a browser address bar, because of a Chromium limitation — it is drawn above the line so it does not cover the text.
+
 ## Walkthrough
 
 - **[Controlling the Chinese IME in Helldivers 2](Helldivers-2-English)** — anti-cheat games cannot be identified by their program file and need binding by window class instead.
