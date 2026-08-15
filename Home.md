@@ -98,6 +98,14 @@ Windows 把輸入法狀態綁在**每個執行緒**上。切到另一個視窗�
 
 只在意一般程式（跨視窗維持模式、綁定一般程式）的話，完全不需要提權，`...-setup-user.exe` 就夠用。
 
+**進階：真的想要提權開機。** 本工具刻意不內建（理由如上），但你可以自己用工作排程器建立一個「登入時、以最高權限」的工作。以**系統管理員**開啟命令提示字元，執行（路徑換成實際安裝位置；admin 版預設在 `C:\Program Files\ImeModePersistence`）：
+
+```
+schtasks /Create /TN "ImeModePersistence-Elevated" /TR "\"C:\Program Files\ImeModePersistence\ImeModePersistence.exe\"" /SC ONLOGON /RL HIGHEST /F
+```
+
+`/RL HIGHEST` 讓它登入時以最高權限啟動且**不跳 UAC**。建立後，請到托盤選單把 app 內建的**開機時自動啟動**關掉，否則未提權的 HKCU Run 登錄項目會在登入時再開一個未提權實例。移除這個排程：`schtasks /Delete /TN "ImeModePersistence-Elevated" /F`。
+
 **綁定的是語言，不是特定輸入法**
 中文、英文、日文可以分別綁定。但同一個語言裝了多個輸入法（注音和倉頡都算中文）時無法指定其中某一個，會用第一個已安裝的。
 

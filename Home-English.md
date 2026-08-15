@@ -69,6 +69,14 @@ A fifth line, *Normal privileges - elevated programs are invisible*, means the u
 
 **Should I run it as administrator?** Only to control programs that themselves run as administrator, as most anti-cheat games do — Windows does not let a lower-privileged program read a higher-privileged one's windows, not even the window class. **Autostart always runs unelevated** (both installers): a program that silently starts elevated at every logon is the persistence pattern antivirus flags, so the utility deliberately does not. To control an elevated program, use **Restart as administrator** in the tray menu to elevate on the spot — once per session, before you need it, accepting one UAC prompt. For ordinary use (mode persistence, binding non-elevated programs) no elevation is needed and `...-setup-user.exe` is enough.
 
+**Advanced: you really want elevated autostart.** The utility deliberately doesn't build this in (reason above), but you can set it up yourself with a Task Scheduler "at logon, highest privileges" task. From an **administrator** command prompt, run (replace the path with your actual install location; the admin build defaults to `C:\Program Files\ImeModePersistence`):
+
+```
+schtasks /Create /TN "ImeModePersistence-Elevated" /TR "\"C:\Program Files\ImeModePersistence\ImeModePersistence.exe\"" /SC ONLOGON /RL HIGHEST /F
+```
+
+`/RL HIGHEST` starts it with highest privileges at logon with **no UAC prompt**. After creating it, turn **off** the app's own *Start automatically at logon* in the tray menu, or the unelevated HKCU Run entry will launch a second, unelevated copy at logon. To remove the task: `schtasks /Delete /TN "ImeModePersistence-Elevated" /F`.
+
 **A binding pins a language, not one specific IME** — Chinese, English and Japanese can each be bound, but if one language has several IMEs installed the first one is used.
 
 **Some programs change it straight back** — the utility retries a few times, then backs off before trying again rather than fighting the program: a few seconds at first, longer the more the program insists, up to half a minute. Switching to another window and back retries immediately.
