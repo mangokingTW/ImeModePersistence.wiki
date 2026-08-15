@@ -1,6 +1,6 @@
 # 同類工具比較
 
-**繁體中文** · [English](Similar-tools-English)
+**繁體中文** · [English](Similar-tools-English) · [简体中文](Similar-tools-Simplified) · [日本語](Similar-tools-Japanese) · [한국어](Similar-tools-Korean)
 
 這種需求別人做過——但每個方案都卡在某個地方。這頁按「**問題 → 競品卡在哪 → 本工具怎麼克服**」整理,說明本工具的優點是怎麼一一解決其他工具的痛點。
 

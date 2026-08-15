@@ -1,6 +1,6 @@
 # ImeModePersistence
 
-[繁體中文](Home) · **English**
+[繁體中文](Home) · **English** · [简体中文](Home-Simplified) · [日本語](Home-Japanese) · [한국어](Home-Korean)
 
 Windows utility that controls how input methods behave across programs: it carries the **input mode you last chose** (native or alphanumeric) to the next window, and can **bind a program to a fixed input language** — including programs whose executable cannot be read, such as anti-cheat protected fullscreen games.
 

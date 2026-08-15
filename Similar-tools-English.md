@@ -1,6 +1,6 @@
 # Similar tools
 
-[繁體中文](Similar-tools) · **English**
+[繁體中文](Similar-tools) · **English** · [简体中文](Similar-tools-Simplified) · [日本語](Similar-tools-Japanese) · [한국어](Similar-tools-Korean)
 
 Others have built for this need — but every option hits a wall somewhere. This page is organised as **problem → where the alternatives stall → how this utility gets past it**, so you can see how its strengths answer the others' pain points.
 

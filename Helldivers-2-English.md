@@ -1,6 +1,6 @@
 # Controlling the Chinese IME in Helldivers 2
 
-[繁體中文](Helldivers-2) · **English**
+[繁體中文](Helldivers-2) · **English** · [简体中文](Helldivers-2-Simplified) · [日本語](Helldivers-2-Japanese) · [한국어](Helldivers-2-Korean)
 
 Helldivers 2 does not reliably handle IME state. If the system is in Chinese mode when you enter the game, keystrokes are intercepted by the IME and there is no dependable in-game way back to alphanumeric.
 

@@ -12,3 +12,21 @@
 - [Helldivers 2 guide](Helldivers-2-English)
 - [Similar tools](Similar-tools-English)
 
+**简体中文**
+
+- [首页](Home-Simplified)
+- [Helldivers 2 教程](Helldivers-2-Simplified)
+- [同类工具比较](Similar-tools-Simplified)
+
+**日本語**
+
+- [ホーム](Home-Japanese)
+- [Helldivers 2 ガイド](Helldivers-2-Japanese)
+- [類似ツール](Similar-tools-Japanese)
+
+**한국어**
+
+- [홈](Home-Korean)
+- [Helldivers 2 가이드](Helldivers-2-Korean)
+- [유사 도구](Similar-tools-Korean)
+

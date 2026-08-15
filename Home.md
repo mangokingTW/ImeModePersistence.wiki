@@ -1,6 +1,6 @@
 # ImeModePersistence
 
-**繁體中文** · [English](Home-English)
+**繁體中文** · [English](Home-English) · [简体中文](Home-Simplified) · [日本語](Home-Japanese) · [한국어](Home-Korean)
 
 Windows 小工具，控制輸入法在程式之間的行為：切換視窗時延續你最後選擇的**輸入模式**（中文／英數），並可把指定程式**綁定到固定的輸入語言** —— 連讀不到執行檔的程式也行，例如有防作弊的全螢幕遊戲。
 

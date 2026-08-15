@@ -1,6 +1,6 @@
 # 在 Helldivers 2 中控制中文輸入法
 
-**繁體中文** · [English](Helldivers-2-English)
+**繁體中文** · [English](Helldivers-2-English) · [简体中文](Helldivers-2-Simplified) · [日本語](Helldivers-2-Japanese) · [한국어](Helldivers-2-Korean)
 
 Helldivers 2 目前無法可靠地處理中文輸入法的狀態。進入遊戲時若系統還在中文模式，按鍵會被輸入法攔走，而遊戲內沒有穩定的方式切回英數。
 
