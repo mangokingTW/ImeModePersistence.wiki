@@ -1,4 +1,6 @@
-# ImeModePersistence
+<h1>
+  <img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/assets/app_icon_trim.png" alt="" height="36" align="absmiddle">&nbsp;ImeModePersistence
+</h1>
 
 [繁體中文](Home) · **English** · [简体中文](Home-Simplified) · [日本語](Home-Japanese) · [한국어](Home-Korean)
 
@@ -45,11 +47,17 @@ Its **second** purpose is pinning a specific program to an input language, inclu
 
 ## What it does
 
+Everything below is on the tray icon's right-click menu:
+
+<p align="center"><img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/docs/screenshots/menu-en-light.png" alt="Tray right-click menu" width="230"></p>
+
 **Keep mode across windows** (on by default) — type Chinese in one window, switch to another, and Chinese comes back. Press Shift to go alphanumeric and that is what the next window gets. It follows your most recent deliberate change. Untick it in the tray menu if you do not want it.
 
 **App language bindings** — pin a program to a language: a terminal always English, Word always Chinese. Right-click → **App language bindings...**, then **Browse** for the program, type just its file name to match it wherever it is installed, press **Use last app**, or **Use window class** for a program whose file cannot be read.
 
-For a program whose path carries a version or whose window class has a generated suffix, type a wildcard instead: `glob:*\game.exe` matches the full path and `class-glob:name_*` the window class, using `*` (any run, path separators included) and `?` (one character). Exact rules always win over wildcards.
+<p align="center"><img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/docs/screenshots/rules-en-light.png" alt="App language bindings dialog" width="620"></p>
+
+For a program whose path carries a version or whose window class has a generated suffix, type a wildcard instead: `glob:*\game.exe` matches the full path and `class-glob:name_*` the window class, using `*` (any run, path separators included) and `?` (one character). Exact rules win over wildcards — that is the **default order**; you can also drag the list to customise it, and the **first match wins**. Each rule can **apply once** (set on the switch, then left alone), and an opt-in **default** (off by default) covers anything unmatched.
 
 **Caret input indicator** (off by default) — **Show input indicator at the cursor** in the tray menu puts a small badge next to the text caret showing what you will actually type: `中` / `あ` / `한` for a language's native mode, `Ａ` when the IME is in alphanumeric mode, or a language code such as `EN`. The choice is remembered. The badge follows the caret and stays out of its own windows; in a field whose reported caret position is unreliable — a browser address bar, because of a Chromium limitation — it is drawn above the line so it does not cover the text.
 
@@ -60,6 +68,8 @@ For a program whose path carries a version or whose window class has a generated
 ## Seeing what it is doing
 
 **Hover** the tray icon rather than clicking it — clicking makes the program you wanted to check lose focus, so you see the wrong thing. Four lines appear: the current program, the language bound to it, the language actually in use, and whether the last switch worked. The bound and actual languages matching means it is working.
+
+<p align="center"><img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/docs/screenshots/status-en-light.png" alt="Full status shown on hover" width="300"></p>
 
 A fifth line, *Normal privileges - elevated programs are invisible*, means the utility is not running as administrator. Double-click for a fuller status window, including which autostart mechanism is configured.
 
@@ -85,4 +95,4 @@ schtasks /Create /TN "ImeModePersistence-Elevated" /TR "\"C:\Program Files\ImeMo
 
 ## Also
 
-The interface follows Windows' display language, Traditional Chinese or English. The installer is English only. Dark mode applies to the title bar only.
+The interface follows Windows' display language — English, Traditional Chinese, Simplified Chinese, Japanese or Korean. The installer is English only. In dark mode the App-language-bindings dialog is fully themed; the transient status and error boxes keep a light body with a dark title bar.

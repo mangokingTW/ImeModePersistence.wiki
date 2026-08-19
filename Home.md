@@ -1,4 +1,6 @@
-# ImeModePersistence
+<h1>
+  <img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/assets/app_icon_trim.png" alt="" height="36" align="absmiddle">&nbsp;ImeModePersistence
+</h1>
 
 **繁體中文** · [English](Home-English) · [简体中文](Home-Simplified) · [日本語](Home-Japanese) · [한국어](Home-Korean)
 
@@ -47,6 +49,10 @@ Windows 把輸入法狀態綁在**每個執行緒**上。切到另一個視窗�
 
 ## 功能
 
+托盤圖示按右鍵，這些功能都在選單裡：
+
+<p align="center"><img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/docs/screenshots/menu-zh-tw-light.png" alt="托盤右鍵選單" width="230"></p>
+
 ### 跨程式維持輸入模式（預設開啟）
 
 在 A 視窗用中文打字，切到 B 視窗時中文模式會被還原。你在 B 按 Shift 改成英數，切到 C 視窗還原的就是英數 —— 跟著你最近一次的手動切換走。不想要就在右鍵選單取消勾選。
@@ -55,11 +61,13 @@ Windows 把輸入法狀態綁在**每個執行緒**上。切到另一個視窗�
 
 把特定程式固定在某個輸入語言：終端機永遠英文、Word 永遠中文。右鍵選單 → **程式綁定輸入語言…**
 
+<p align="center"><img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/docs/screenshots/rules-zh-tw-light.png" alt="程式綁定輸入語言對話框" width="620"></p>
+
 - **瀏覽** 選出執行檔 → 只對那個位置的程式生效
 - 只填檔名（`notepad.exe`）→ 不管裝在哪都適用
 - **用剛才的程式** → 自動填入你開這個視窗之前用的程式
 - **用視窗類別** → 給讀不到執行檔的程式用，見下面的教學
-- **萬用字元（進階）** → 路徑帶版本號、或視窗類別有生成後綴時，直接在欄位輸入 `glob:*\game.exe`（比對路徑）或 `class-glob:name_*`（比對視窗類別），支援 `*`（任意長度，含路徑分隔符）與 `?`（單一字元）。精確規則一律優先於萬用字元。
+- **萬用字元（進階）** → 路徑帶版本號、或視窗類別有生成後綴時，直接在欄位輸入 `glob:*\game.exe`（比對路徑）或 `class-glob:name_*`（比對視窗類別），支援 `*`（任意長度，含路徑分隔符）與 `?`（單一字元）。精確規則一律優先於萬用字元 —— 這是**預設順序**，你也可以拖拉清單自訂，**由上到下第一個符合的優先**；每條規則可設**只套用一次**（進視窗設一次、之後不再強制），全部都不符合時還能啟用一條**預設語言**（預設關閉）。
 
 ### 游標輸入指示器（預設關閉）
 
@@ -74,6 +82,8 @@ Windows 把輸入法狀態綁在**每個執行緒**上。切到另一個視窗�
 ## 怎麼知道它在做什麼
 
 **把滑鼠停在圖示上**，不要點。停留就會顯示狀態；**點下去會讓你想查的程式失去焦點**，看到的就不是它了。
+
+<p align="center"><img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/docs/screenshots/status-zh-tw-light.png" alt="停在圖示上顯示的狀態" width="300"></p>
 
 | 行 | 意思 |
 |---|---|
@@ -117,4 +127,4 @@ schtasks /Create /TN "ImeModePersistence-Elevated" /TR "\"C:\Program Files\ImeMo
 
 ## 其他
 
-介面語言跟著 Windows 的顯示語言自動選繁體中文或英文。安裝程式的畫面只有英文。深色模式只作用在視窗標題列。
+介面語言跟著 Windows 的顯示語言自動選擇（英文、繁中、簡中、日文、韓文）。安裝程式的畫面只有英文。深色模式下，程式綁定對話框整個套用；狀態／錯誤這類暫時性小框維持淺底、僅標題列變暗。

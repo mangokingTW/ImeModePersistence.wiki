@@ -1,4 +1,6 @@
-# ImeModePersistence
+<h1>
+  <img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/assets/app_icon_trim.png" alt="" height="36" align="absmiddle">&nbsp;ImeModePersistence
+</h1>
 
 [繁體中文](Home) · [English](Home-English) · **简体中文** · [日本語](Home-Japanese) · [한국어](Home-Korean)
 
@@ -47,6 +49,10 @@ Windows 把输入法状态绑在**每个线程**上。切到另一个窗口时�
 
 ## 功能
 
+托盘图标按右键，这些功能都在菜单里：
+
+<p align="center"><img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/docs/screenshots/menu-zh-cn-light.png" alt="托盘右键菜单" width="230"></p>
+
 ### 跨程序维持输入模式（默认开启）
 
 在 A 窗口用中文打字，切到 B 窗口时中文模式会被还原。你在 B 按 Shift 改成英数，切到 C 窗口还原的就是英数 —— 跟着你最近一次的手动切换走。不想要就在右键菜单取消勾选。
@@ -55,11 +61,13 @@ Windows 把输入法状态绑在**每个线程**上。切到另一个窗口时�
 
 把特定程序固定在某个输入语言：终端永远英文、Word 永远中文。右键菜单 → **程序绑定输入语言…**
 
+<p align="center"><img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/docs/screenshots/rules-zh-cn-light.png" alt="程序绑定输入语言对话框" width="620"></p>
+
 - **浏览** 选出可执行文件 → 只对那个位置的程序生效
 - 只填文件名（`notepad.exe`）→ 不管装在哪都适用
 - **用刚才的程序** → 自动填入你开这个窗口之前用的程序
 - **用窗口类别** → 给读不到可执行文件的程序用，见下面的教程
-- **通配符（高级）** → 路径带版本号、或窗口类别有生成后缀时，直接在字段输入 `glob:*\game.exe`（比对路径）或 `class-glob:name_*`（比对窗口类别），支持 `*`（任意长度，含路径分隔符）与 `?`（单一字符）。精确规则一律优先于通配符。
+- **通配符（高级）** → 路径带版本号、或窗口类别有生成后缀时，直接在字段输入 `glob:*\game.exe`（比对路径）或 `class-glob:name_*`（比对窗口类别），支持 `*`（任意长度，含路径分隔符）与 `?`（单一字符）。精确规则一律优先于通配符 —— 这是**默认顺序**，你也可以拖拉列表自定义，**由上到下第一个符合的优先**；每条规则可设**只套用一次**（进窗口设一次、之后不再强制），全部都不符合时还能启用一条**默认语言**（默认关闭）。
 
 ### 光标输入指示器（默认关闭）
 
@@ -74,6 +82,8 @@ Windows 把输入法状态绑在**每个线程**上。切到另一个窗口时�
 ## 怎么知道它在做什么
 
 **把鼠标停在图标上**，不要点。停留就会显示状态；**点下去会让你想查的程序失去焦点**，看到的就不是它了。
+
+<p align="center"><img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/docs/screenshots/status-zh-cn-light.png" alt="停在图标上显示的状态" width="300"></p>
 
 | 行 | 意思 |
 |---|---|
@@ -117,4 +127,4 @@ schtasks /Create /TN "ImeModePersistence-Elevated" /TR "\"C:\Program Files\ImeMo
 
 ## 其他
 
-界面语言跟着 Windows 的显示语言自动选繁体中文或英文。安装程序的画面只有英文。深色模式只作用在窗口标题栏。
+界面语言跟着 Windows 的显示语言自动选择（英文、繁中、简中、日文、韩文）。安装程序的画面只有英文。深色模式下，程序绑定对话框整个套用；状态／错误这类临时小框维持浅底、仅标题栏变暗。
