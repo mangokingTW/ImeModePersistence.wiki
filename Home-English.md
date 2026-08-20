@@ -18,6 +18,16 @@ Windows utility that controls how input methods behave across programs: it carri
 >
 > **Code signing:** this project uses [SignPath Foundation](https://signpath.org) for free code signing (application pending). Until it is active, releases are unsigned — see the [code signing policy](https://github.com/mangokingTW/ImeModePersistence/blob/main/docs/code-signing-policy.md).
 
+## ⚠️ Known issues
+
+**Modern TSF/WinUI apps (the packaged Windows 11 Notepad and similar) need the utility run as administrator to hold their input mode.**
+
+Their real edit field sits in a focused child window behind Windows' UIPI, reachable only by an elevated (high-integrity) process.
+
+- Unelevated: classic and Chromium apps (Chrome, Discord) still work; these do not.
+- Fix: run as administrator (tray → "Restart as administrator").
+- The **Microsoft Store build cannot do this at all** — the OS denies packaged apps the required privilege; use the desktop build for those apps.
+
 ## Install
 
 From [Releases](https://github.com/mangokingTW/ImeModePersistence/releases):

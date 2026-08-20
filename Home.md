@@ -18,6 +18,16 @@ Windows 小工具，控制輸入法在程式之間的行為：切換視窗時延
 >
 > **程式碼簽章：** 本專案使用 [SignPath Foundation](https://signpath.org) 提供的免費程式碼簽章（審核中）。生效前釋出檔未簽章，見[簽章政策](https://github.com/mangokingTW/ImeModePersistence/blob/main/docs/code-signing-policy.md)。
 
+## ⚠️ 已知問題
+
+**現代 TSF/WinUI 程式（新版記事本等封裝程式）需以系統管理員執行，才能維持輸入模式。**
+
+這類程式真正的輸入欄位在焦點子視窗、受 Windows 的 UIPI 保護，只有提權（高完整性）程式搆得到。
+
+- 未提權時：傳統程式與 Chromium（Chrome、Discord）照常運作；新版記事本這類則不受控。
+- 解法：以系統管理員執行（工具列 →「以系統管理員重新啟動」）。
+- **Microsoft Store 版無法做到** —— 封裝程式被系統拒絕所需權限；這些程式請改用桌面版並以系統管理員執行。
+
 ## 安裝
 
 到 [Releases](https://github.com/mangokingTW/ImeModePersistence/releases) 下載三種之一：
