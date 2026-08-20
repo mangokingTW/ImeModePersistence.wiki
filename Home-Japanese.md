@@ -16,7 +16,7 @@
 >
 > 削除されてしまった場合は、ポータブル版の `zip` を使うか、*ログオン時に自動的に起動する* のチェックを外してください。
 >
-> **コード署名について:** このプロジェクトは無償のコード署名のために [SignPath Foundation](https://signpath.org) を利用しています（申請中）。有効になるまで、リリースは未署名です。[コード署名ポリシー](https://github.com/mangokingTW/ImeModePersistence/blob/main/docs/code-signing-policy.md) を参照してください。
+> **コード署名について:** リリースは未署名です。代わりに各成果物へビルドの来歴（build provenance）が付きます —— GitHub Actions がタグからビルドし、`gh attestation verify` で検証できる証明が添付されます。
 
 ## インストール
 

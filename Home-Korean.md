@@ -16,7 +16,7 @@
 >
 > 삭제되는 경우: 포터블 `zip`을 사용하거나, *로그온 시 자동 시작*을 체크하지 않은 채로 두세요.
 >
-> **코드 서명:** 이 프로젝트는 무료 코드 서명을 위해 [SignPath Foundation](https://signpath.org)을 사용합니다(신청 대기 중). 활성화되기 전까지 릴리스는 서명되지 않습니다 — [코드 서명 정책](https://github.com/mangokingTW/ImeModePersistence/blob/main/docs/code-signing-policy.md)을 참고하세요.
+> **코드 서명:** 릴리스는 서명되지 않습니다. 대신 각 아티팩트에 빌드 프로버넌스(build provenance)가 포함됩니다 — GitHub Actions가 태그에서 빌드하며 `gh attestation verify`로 검증할 수 있는 증명이 첨부됩니다.
 
 ## 설치
 

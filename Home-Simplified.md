@@ -16,7 +16,7 @@ Windows 小工具，控制输入法在程序之间的行为：切换窗口时延
 >
 > 遇到删除时：改用免安装的 `zip`，或不勾选「开机时自动启动」。
 >
-> **代码签名：** 本项目使用 [SignPath Foundation](https://signpath.org) 提供的免费代码签名（审核中）。生效前发布文件未签名，见[签名政策](https://github.com/mangokingTW/ImeModePersistence/blob/main/docs/code-signing-policy.md)。
+> **代码签名：** 发布文件未签名。改以构建来源证明（build provenance）佐证 —— 每个发布产物都由 GitHub Actions 从对应 tag 构建并附上证明，可用 `gh attestation verify` 验证。
 
 ## 安装
 

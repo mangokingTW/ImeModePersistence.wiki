@@ -16,7 +16,7 @@ Windows 小工具，控制輸入法在程式之間的行為：切換視窗時延
 >
 > 遇到刪除時：改用免安裝的 `zip`，或不勾選「開機時自動啟動」。
 >
-> **程式碼簽章：** 本專案使用 [SignPath Foundation](https://signpath.org) 提供的免費程式碼簽章（審核中）。生效前釋出檔未簽章，見[簽章政策](https://github.com/mangokingTW/ImeModePersistence/blob/main/docs/code-signing-policy.md)。
+> **程式碼簽章：** 釋出檔未簽章。改以建置來源證明（build provenance）佐證 —— 每個釋出產物都由 GitHub Actions 從對應 tag 建置並附上證明，可用 `gh attestation verify` 驗證。
 
 ## ⚠️ 已知問題
 

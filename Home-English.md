@@ -16,7 +16,7 @@ Windows utility that controls how input methods behave across programs: it carri
 >
 > If it gets deleted: use the portable `zip`, or leave *Start automatically at logon* unticked.
 >
-> **Code signing:** this project uses [SignPath Foundation](https://signpath.org) for free code signing (application pending). Until it is active, releases are unsigned — see the [code signing policy](https://github.com/mangokingTW/ImeModePersistence/blob/main/docs/code-signing-policy.md).
+> **Code signing:** releases are unsigned. Each artifact ships build provenance instead — built by GitHub Actions from its tag with an attestation you can check via `gh attestation verify`.
 
 ## ⚠️ Known issues
 
