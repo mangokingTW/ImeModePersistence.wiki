@@ -18,14 +18,6 @@ Windows utility that controls how input methods behave across programs: it carri
 >
 > **Code signing:** releases are unsigned. Each artifact ships build provenance instead — built by GitHub Actions from its tag with an attestation you can check via `gh attestation verify`.
 
-## Modern TSF/WinUI app support
-
-**Modern TSF/WinUI apps (the packaged Windows 11 Notepad and similar)** have their edit fields in focused child windows protected by Windows UIPI:
-
-- **Sidecar Helper support (Recommended)**: Click **"Enable WinUI/Admin support..."** in the tray menu (accepting one UAC prompt to start an elevated helper service). The helper bridges UIPI barriers to hold the input mode seamlessly. **Supported in both the Microsoft Store and desktop builds!**
-- **Desktop build direct elevation**: Or click "Restart as administrator".
-- **When disabled**: Classic and Chromium apps (Chrome, Discord) still work normally; UIPI-protected modern windows do not persist.
-
 ## Install
 
 From [Releases](https://github.com/mangokingTW/ImeModePersistence/releases):
@@ -82,6 +74,10 @@ For a program whose path carries a version or whose window class has a generated
 A fifth line, *Normal privileges - elevated programs are invisible*, means the utility is not running as administrator. Double-click for a fuller status window, including which autostart mechanism is configured.
 
 ## Common questions
+
+**Why is input mode not kept in modern windows like Windows 11 Notepad?** — Their real edit field sits in a focused child window protected by Windows UIPI.
+- **Fix (Recommended)**: Click **"Enable WinUI/Admin support..."** in the tray menu (accepting one UAC prompt to start a background helper service). The helper bridges UIPI barriers to hold the input mode seamlessly. **Supported in both Microsoft Store and desktop builds!**
+- **Desktop build direct elevation**: Or click "Restart as administrator" in the tray menu.
 
 **The current program shows something starting with `class:`** — normal, not a fault. Some programs, mostly anti-cheat games, do not let others read their file location, so the utility identifies them by window class instead. That `class:...` string is what a binding rule needs.
 
