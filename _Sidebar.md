@@ -4,12 +4,14 @@
 
 - [首頁](Home)
 - [Helldivers 2 教學](Helldivers-2)
+- [Sidecar Helper 架構與安全](Sidecar-Helper-Architecture)
 - [同類工具比較](Similar-tools)
 
 **English**
 
 - [Home](Home-English)
 - [Helldivers 2 guide](Helldivers-2-English)
+- [Sidecar Helper Architecture](Sidecar-Helper-Architecture-English)
 - [Similar tools](Similar-tools-English)
 
 **简体中文**
