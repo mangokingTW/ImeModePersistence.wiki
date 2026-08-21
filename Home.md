@@ -20,12 +20,11 @@ Windows 小工具，控制輸入法在程式之間的行為：切換視窗時延
 
 ## 安裝
 
-到 [Releases](https://github.com/mangokingTW/ImeModePersistence/releases) 下載三種之一：
+到 [Releases](https://github.com/mangokingTW/ImeModePersistence/releases) 下載：
 
 | 檔案 | 說明 |
 |---|---|
-| `...-setup-admin.exe` | 需要管理員權限。**有防作弊的遊戲需要這個版本** |
-| `...-setup-user.exe` | 不需要管理員權限，但無法控制提權的程式 |
+| `...-setup.exe` | **推薦**：標準安裝檔（安裝時可選擇為目前使用者或全機安裝） |
 | `...-x64.zip` | 免安裝，解壓即用 |
 
 安裝時勾選 **開機時自動啟動**。裝好就會運作，不需要其他設定。

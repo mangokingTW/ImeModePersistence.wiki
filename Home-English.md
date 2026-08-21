@@ -24,8 +24,7 @@ From [Releases](https://github.com/mangokingTW/ImeModePersistence/releases):
 
 | File | What it is |
 |---|---|
-| `...-setup-admin.exe` | Needs administrator rights. **Required for anti-cheat protected games** |
-| `...-setup-user.exe` | No administrator rights, but cannot control elevated programs |
+| `...-setup.exe` | **Recommended**: standard installer (supports per-user or all-users installation) |
 | `...-x64.zip` | Portable; unzip and run |
 
 Tick **Start automatically at logon** during setup. It then runs in the notification area at the bottom right — Windows 11 hides new icons behind the **⌃** chevron next to the clock. It works as soon as it is installed; no configuration needed.
