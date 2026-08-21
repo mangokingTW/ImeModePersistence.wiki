@@ -18,15 +18,13 @@ Windows utility that controls how input methods behave across programs: it carri
 >
 > **Code signing:** releases are unsigned. Each artifact ships build provenance instead — built by GitHub Actions from its tag with an attestation you can check via `gh attestation verify`.
 
-## ⚠️ Known issues
+## Modern TSF/WinUI app support
 
-**Modern TSF/WinUI apps (the packaged Windows 11 Notepad and similar) need the utility run as administrator to hold their input mode.**
+**Modern TSF/WinUI apps (the packaged Windows 11 Notepad and similar)** have their edit fields in focused child windows protected by Windows UIPI:
 
-Their real edit field sits in a focused child window behind Windows' UIPI, reachable only by an elevated (high-integrity) process.
-
-- Unelevated: classic and Chromium apps (Chrome, Discord) still work; these do not.
-- Fix: run as administrator (tray → "Restart as administrator").
-- The **Microsoft Store build cannot do this at all** — the OS denies packaged apps the required privilege; use the desktop build for those apps.
+- **Sidecar Helper support (Recommended)**: Click **"Enable WinUI/Admin support..."** in the tray menu (accepting one UAC prompt to start an elevated helper service). The helper bridges UIPI barriers to hold the input mode seamlessly. **Supported in both the Microsoft Store and desktop builds!**
+- **Desktop build direct elevation**: Or click "Restart as administrator".
+- **When disabled**: Classic and Chromium apps (Chrome, Discord) still work normally; UIPI-protected modern windows do not persist.
 
 ## Install
 
