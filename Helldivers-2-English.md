@@ -5,9 +5,6 @@
 Helldivers 2 does not reliably handle IME state. If the system is in Chinese mode when you enter the game, keystrokes are intercepted by the IME and there is no dependable in-game way back to alphanumeric.
 
 This page pins the game to English.
-
-> **This utility is in development and unsigned**, and antivirus may classify it as a virus and delete it. See the [home page](Home-English) for the details, and judge for yourself whether to use it.
-
 ## Why ordinary IME tools fail here
 
 The game reads the keyboard directly and does not accept the kind of instruction other programs use to switch input languages. Its anti-cheat also stops other programs from seeing which program it is — so a rule that names an executable never applies to it.
