@@ -1,6 +1,10 @@
 <h1>
-  <img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/assets/app_icon_trim.png" alt="" height="36" align="absmiddle">&nbsp;ImeModePersistence
+  <img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/assets/app_icon_trim.png" alt="" height="36" align="absmiddle">&nbsp;输入法工具箱
 </h1>
+
+<sub>IME Mode Persistence</sub>
+
+**跨窗口维持中/英，并为程序绑定输入语言**
 
 [繁體中文](Home) · [English](Home-English) · **简体中文** · [日本語](Home-Japanese) · [한국어](Home-Korean)
 

@@ -1,6 +1,8 @@
 <h1>
-  <img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/assets/app_icon_trim.png" alt="" height="36" align="absmiddle">&nbsp;ImeModePersistence
+  <img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/assets/app_icon_trim.png" alt="" height="36" align="absmiddle">&nbsp;IME Mode Persistence
 </h1>
+
+**Carry your input mode across windows, and bind programs to a fixed input language**
 
 [繁體中文](Home) · **English** · [简体中文](Home-Simplified) · [日本語](Home-Japanese) · [한국어](Home-Korean)
 
