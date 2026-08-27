@@ -1,5 +1,5 @@
 <h1>
-  <img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/assets/app_icon_trim.png" alt="" height="36" align="absmiddle">&nbsp;ImeModePersistence
+  <img src="https://raw.githubusercontent.com/mangokingTW/ImeModePersistence/main/assets/app_icon_trim.png" alt="" height="36" align="absmiddle">&nbsp;IME Mode Persistence
 </h1>
 
 [繁體中文](Home) · [English](Home-English) · [简体中文](Home-Simplified) · **日本語** · [한국어](Home-Korean)
