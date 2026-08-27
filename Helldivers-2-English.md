@@ -19,7 +19,7 @@ This utility works around both: it identifies the window by its **class** (a nam
 
 ## Steps
 
-1. Install `...-setup-admin.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon** (it starts unelevated at logon). **Before controlling the game, remember the requirement above: right-click → Restart as administrator.**
+1. Install `...-setup.exe` from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases), ticking **Start automatically at logon** (it starts unelevated at logon). **Before controlling the game, remember the requirement above: right-click → Restart as administrator.**
 
    Setup also offers **Bind Helldivers 2 to English input**. Tick it and steps 5–8 below happen for you on first run — skip to "Checking it worked". Leave it unticked to set the rule by hand, or to bind a different language.
 2. Start Helldivers 2, then press the **Windows key** to bring up the taskbar.
@@ -50,9 +50,7 @@ Untick **Keep mode across windows** in the tray menu. Bindings keep working.
 | App shows `(unknown)` | Not running as administrator. Tray menu → **Restart as administrator** |
 | Bound language shows `(no rule)` | The rule does not match. Check it is exactly the `class:` string the tooltip shows |
 | The list shows a different program | It captured the wrong one. Select it, press **Remove selected**, return to the game and try again |
-| Last attempt says it did not take effect | Please [report it](https://github.com/mangokingTW/ImeModePersistence/issues), but see below |
-| Updating asks you to close the program | You used the no-administrator installer and elevated by hand. Reinstall with `...-setup-admin.exe` |
-| It does not start at logon | Tick **Start automatically at logon** during setup, or from the tray menu — while elevated it registers an elevated scheduled task |
+| Last attempt says it did not take effect | Please [report it](https://github.com/mangokingTW/ImeModePersistence/issues), but see below || It does not start at logon | Tick **Start automatically at logon** during setup, or from the tray menu — while elevated it registers an elevated scheduled task |
 
 ## What this does not do
 
