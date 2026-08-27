@@ -62,6 +62,8 @@ For a program whose path carries a version or whose window class has a generated
 
 **Caret input indicator** (off by default) — **Show input indicator at the cursor** in the tray menu puts a small badge next to the text caret showing what you will actually type: `中` / `あ` / `한` for a language's native mode, `Ａ` when the IME is in alphanumeric mode, or a language code such as `EN`. The choice is remembered. The badge follows the caret and stays out of its own windows; in a field whose reported caret position is unreliable — a browser address bar, because of a Chromium limitation — it is drawn above the line so it does not cover the text.
 
+> **The input indicator does not appear in these locations**: the **taskbar and Start menu search box**, **Windows Terminal**, and **File Explorer**. These are system-level surfaces on which Windows permits only code-signed applications to display content, and this utility is not currently signed. It works in ordinary applications — browsers, text editors including Notepad, Office, chat clients, and games.
+
 ## Walkthrough
 
 - **[Controlling the Chinese IME in Helldivers 2](Helldivers-2-English)** — anti-cheat games cannot be identified by their program file and need binding by window class instead.
