@@ -8,33 +8,29 @@
 
 Windows utility that controls how input methods behave across programs: it carries the **input mode you last chose** (native or alphanumeric) to the next window, and can **bind a program to a fixed input language** — including programs whose executable cannot be read, such as anti-cheat protected fullscreen games.
 
-> ### ⚠ In development and unsigned — judge for yourself
->
-> This utility is still in development and has **no code-signing certificate**. Windows Defender may therefore classify it as a virus and **delete it outright**; the known detection is `Behavior:Win32/Persistence.A!ml`.
->
-> That detection is on the logon task created by *Start automatically at logon*. Any program offering to start at logon must do the same thing, and an unsigned program doing it is what behaviour monitoring watches for. A false-positive report has been submitted to Microsoft, but **nobody can guarantee what an antivirus will decide.**
->
-> The source, build workflow and release artifacts are all public and built by GitHub Actions from the tagged commit, so you can inspect or reproduce them. On that basis, **whether to keep using it is your decision.**
->
-> If it gets deleted: use the portable `zip`, or leave *Start automatically at logon* unticked.
->
-> **Code signing:** releases are unsigned. Each artifact ships build provenance instead — built by GitHub Actions from its tag with an attestation you can check via `gh attestation verify`.
-
 ## Install
 
-From [Releases](https://github.com/mangokingTW/ImeModePersistence/releases):
+**Recommended: [Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** — signed, auto-updates, and doesn't hit the issues noted below.
+
+You can also get it from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases):
 
 | File | What it is |
 |---|---|
-| `...-setup.exe` | **Recommended**: standard installer (supports per-user or all-users installation) |
+| `...-setup.exe` | Standard installer (supports per-user or all-users installation) |
 | `...-x64.zip` | Portable; unzip and run |
 
 Tick **Start automatically at logon** during setup. It then runs in the notification area at the bottom right — Windows 11 hides new icons behind the **⌃** chevron next to the clock. It works as soon as it is installed; no configuration needed.
 
-Two things commonly get in the way:
-
-- The blue **Windows protected your PC** screen → *More info → Run anyway*. The files are unsigned, so this is a reputation warning rather than a virus detection.
-- **Antivirus deleting the installer** → unsigned installers are frequently caught by heuristics. Use the portable `zip`, which is functionally identical.
+> ### ⚠ The GitHub build is unsigned
+>
+> This note only applies to the installer or zip **downloaded from GitHub Releases** — the **Microsoft Store build above is signed** and does not hit any of this.
+>
+> The GitHub build currently has no code-signing certificate, so you may see:
+>
+> - The blue **Windows protected your PC** screen → *More info → Run anyway*. This is a reputation warning, not a virus detection.
+> - **Antivirus deleting the installer** — the known detection is `Behavior:Win32/Persistence.A!ml`, on the logon task created by *Start automatically at logon*. Use the portable `zip` instead, or leave that option unticked. A false-positive report has been submitted to Microsoft, but nobody can guarantee what an antivirus will decide.
+>
+> The source, build workflow and release artifacts are all public and built by GitHub Actions from the tagged commit, with build provenance you can check via `gh attestation verify`. If this bothers you, the Microsoft Store build above sidesteps it entirely.
 
 ## Why you would want it
 
