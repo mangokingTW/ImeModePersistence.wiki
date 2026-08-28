@@ -10,7 +10,7 @@ Windows utility that controls how input methods behave across programs: it carri
 
 ## Install
 
-**Recommended: [Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** — signed, auto-updates, and doesn't hit the issues noted below.
+**Recommended: [Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** — signed, auto-updates.
 
 You can also get it from [Releases](https://github.com/mangokingTW/ImeModePersistence/releases):
 

@@ -8,7 +8,7 @@
 
 ## 설치
 
-**추천: [Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** —— 서명되어 있고 자동 업데이트되며, 아래에서 설명하는 문제가 없습니다.
+**추천: [Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** —— 서명되어 있고 자동 업데이트됩니다.
 
 [Releases](https://github.com/mangokingTW/ImeModePersistence/releases)에서 받을 수도 있습니다:
 

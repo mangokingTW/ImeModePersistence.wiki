@@ -8,7 +8,7 @@
 
 ## インストール
 
-**推奨：[Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** —— 署名済みで自動更新され、下記の問題は発生しません。
+**推奨：[Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** —— 署名済みで自動更新されます。
 
 [Releases](https://github.com/mangokingTW/ImeModePersistence/releases) から入手することもできます：
 

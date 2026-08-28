@@ -10,7 +10,7 @@ Windows 小工具，控制输入法在程序之间的行为：切换窗口时延
 
 ## 安装
 
-**推荐：[Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** —— 已签名、自动更新，没有下面提到的问题。
+**推荐：[Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** —— 已签名、自动更新。
 
 也可以到 [Releases](https://github.com/mangokingTW/ImeModePersistence/releases) 下载：
 

@@ -10,7 +10,7 @@ Windows 小工具，控制輸入法在程式之間的行為：切換視窗時延
 
 ## 安裝
 
-**推薦：[Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** —— 已簽章、自動更新，沒有下面提到的問題。
+**推薦：[Microsoft Store](https://apps.microsoft.com/detail/9P05QQZ2P5XC)** —— 已簽章、自動更新。
 
 也可以到 [Releases](https://github.com/mangokingTW/ImeModePersistence/releases) 下載：
 
